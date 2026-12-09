@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Syntetická fixture z tests/fixtures/generuj.py: štruktúra portálu, vymyslené firmy, ľudia a texty. -->
+<urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <url>
+        <loc>https://www.startupjobs.cz/nabidka/41001/python-vyvojar-ka-interni-nastroje</loc>
+    </url>
+    <url>
+        <loc>https://www.startupjobs.cz/nabidka/41007/fractional-cto</loc>
+    </url>
+    <url>
+        <loc>https://www.startupjobs.cz/nabidka/41015/ai-engineer-automatizace</loc>
+    </url>
+    <url>
+        <loc>https://www.startupjobs.cz/nabidka/41022/head-of-technology</loc>
+    </url>
+    <url>
+        <loc>https://www.startupjobs.cz/nabidka/41030/spoluzakladatel-ka-cto</loc>
+    </url>
+</urlset>

@@ -1,0 +1,173 @@
+{
+  "zdroje": [
+    {
+      "typ": "kategoria",
+      "slug": "informacne-technologie"
+    },
+    {
+      "typ": "kategoria",
+      "slug": "manazment"
+    },
+    {
+      "typ": "hladanie",
+      "q": "CTO"
+    },
+    {
+      "typ": "hladanie",
+      "q": "technický riaditeľ"
+    },
+    {
+      "typ": "hladanie",
+      "q": "IT manažér"
+    },
+    {
+      "typ": "hladanie",
+      "q": "head of IT"
+    },
+    {
+      "typ": "hladanie",
+      "q": "vedúci IT"
+    },
+    {
+      "typ": "hladanie",
+      "q": "automatizácia procesov"
+    },
+    {
+      "typ": "hladanie",
+      "q": "AI automatizácia"
+    },
+    {
+      "typ": "hladanie",
+      "q": "AI agent"
+    },
+    {
+      "typ": "hladanie",
+      "q": "umelá inteligencia"
+    },
+    {
+      "typ": "hladanie",
+      "q": "prompt"
+    },
+    {
+      "typ": "hladanie",
+      "q": "Next.js"
+    },
+    {
+      "typ": "hladanie",
+      "q": "Supabase"
+    },
+    {
+      "typ": "hladanie",
+      "q": "TypeScript"
+    },
+    {
+      "typ": "hladanie",
+      "q": "správca IT"
+    },
+    {
+      "typ": "hladanie",
+      "q": "IT administrátor"
+    },
+    {
+      "typ": "hladanie",
+      "q": "Odoo"
+    },
+    {
+      "typ": "hladanie",
+      "q": "ERP"
+    },
+    {
+      "typ": "hladanie",
+      "q": "CRM"
+    },
+    {
+      "typ": "hladanie",
+      "q": "digitalizácia"
+    },
+    {
+      "typ": "hladanie",
+      "q": "Google Workspace"
+    },
+    {
+      "typ": "hladanie",
+      "q": "e-shop"
+    },
+    {
+      "typ": "hladanie",
+      "q": "Head of Technology"
+    },
+    {
+      "typ": "hladanie",
+      "q": "solution architect"
+    },
+    {
+      "typ": "hladanie",
+      "q": "digitálna transformácia"
+    },
+    {
+      "typ": "hladanie",
+      "q": "AI engineer"
+    },
+    {
+      "typ": "hladanie",
+      "q": "fractional"
+    },
+    {
+      "typ": "hladanie",
+      "q": "spoluzakladateľ"
+    },
+    {
+      "typ": "hladanie",
+      "q": "co-founder"
+    },
+    {
+      "portal": "jobscz",
+      "typ": "hladanie",
+      "q": "CTO"
+    },
+    {
+      "portal": "jobscz",
+      "typ": "hladanie",
+      "q": "Head of IT"
+    },
+    {
+      "portal": "jobscz",
+      "typ": "hladanie",
+      "q": "Head of Technology"
+    },
+    {
+      "portal": "jobscz",
+      "typ": "hladanie",
+      "q": "AI engineer"
+    },
+    {
+      "portal": "jobscz",
+      "typ": "hladanie",
+      "q": "AI automatizace"
+    },
+    {
+      "portal": "jobscz",
+      "typ": "hladanie",
+      "q": "solution architect"
+    },
+    {
+      "portal": "jobscz",
+      "typ": "hladanie",
+      "q": "fractional"
+    },
+    {
+      "portal": "jobscz",
+      "typ": "hladanie",
+      "q": "spoluzakladatel"
+    },
+    {
+      "portal": "jobscz",
+      "typ": "hladanie",
+      "q": "co-founder"
+    },
+    {
+      "portal": "startupjobs",
+      "typ": "sitemap"
+    }
+  ]
+}
