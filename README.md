@@ -6,7 +6,7 @@ The code, comments and the task procedure are in Slovak (the language of the por
 
 ## Why
 
-I was looking for two kinds of postings at the same time: part-time or contract roles for myself, and small companies hiring for exactly the kind of work my company delivers. Portal e-mail alerts were noisy, keyword alerts missed roles filed under unrelated categories, and reading 100+ new postings a day by hand was not sustainable.
+I was looking for two kinds of postings at the same time: fractional CTO and contract roles for myself, and small companies hiring for exactly the kind of work my company delivers. Portal e-mail alerts were noisy, keyword alerts missed roles filed under unrelated categories, and reading 100+ new postings a day by hand was not sustainable.
 
 The goal is one e-mail per weekday with a few relevant postings. Each one has a reason, a main risk and, for the best ones, a reply ready to paste into the portal's form. Every posting is evaluated once.
 
